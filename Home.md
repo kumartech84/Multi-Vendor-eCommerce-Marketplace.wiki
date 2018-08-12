@@ -16,3 +16,13 @@
 
 6. Advanced Navigation & Dashboard
 
+7. Dynamic Product Attributes and Multi Level Categories
+
+8. Online & Offline Payment Gateway 
+
+9. Customer Modules
+
+10. Ads & Banner Management
+
+Standalone System - Our [Multi Vendor Shopping Cart Software](https://www.kopatech.com/ecommerce-multi-vendor-marketplace-software) integrated all the advanced modules. Its standalone solution with own brand license [ White label solution ].
+
